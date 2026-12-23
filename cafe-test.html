@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ركن الموج</title>
+<meta name="claude:search" content="A sample one-page café website in Arabic and English. Visitors browse a drinks and sweets menu with prices, add items to an order, choose pickup, table or delivery, and get a ready WhatsApp message. It has a sunset sea illustration with a coffee cup, in teal and coral. Also known as a restaurant menu page, online ordering demo or landing page template.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#062b30);--ink:light-dark(#0b3338,#eaf6f3);--soft:light-dark(#47686b,#a9cbc9);--sea:light-dark(#0d6470,#0a464f);--deep:light-dark(#094853,#041f24);--sky1:light-dark(#ffb48a,#123f58);--sky2:light-dark(#ffe0b8,#d9745a);--sun:light-dark(#fff3d6,#ffd9a0);--pop:#e8492f;--line:light-dark(#cfe0df,#1c4d53);--tile:light-dark(#ffe9d2,#0d3f46)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lalezar,"Readex Pro",Tahoma,sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,46px)}h3,p{margin:0}
+.band{padding:clamp(36px,6vw,72px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 26px;border:0;border-radius:8px;background:#c93a22;color:#fff;font-weight:600;text-decoration:none}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:8px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:22px;min-height:44px}
+nav b{font:400 26px/1 Lalezar,Tahoma,sans-serif;margin-inline-end:auto}
+nav a{color:#fff;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#lang{min-height:44px;padding:4px 14px;border:1px solid #ffffff80;border-radius:8px;background:none;color:#fff}
+@media(max-width:560px){nav .in{gap:14px}nav a{font-size:14px}nav b{font-size:22px}nav .hide{display:none}}
+#hero{background:linear-gradient(var(--sky1),var(--sky2));text-align:center;padding-top:clamp(36px,6vw,68px)}
+#hero .t{padding:0 16px;max-width:680px;margin:auto}
+h1{font-size:clamp(38px,7vw,52px)}
+:root:not([data-theme=light]) #hero .t{color:light-dark(#4a1c14,#fff)}#hero .t{color:light-dark(#4a1c14,#fff)}
+#hero p{font-size:17px;margin:12px auto 22px;max-width:46ch}
+#hero svg{display:block;width:100%;height:clamp(280px,40vw,440px);margin-top:-10px}
+</style>
+<nav><div class="in"><b data-en="Rukn Al Mawj">ركن الموج</b>
+<a href="#menu" data-en="Menu">المنيو</a><a href="#visit" class="hide" data-en="Visit us">زورونا</a><a href="#order" data-en="Order">اطلب</a>
+<button id="lang" type="button" lang="en">English</button></div></nav>
+
+<header id="hero">
+<div class="t"><h1 data-en="Coffee by the sea in Al Khobar">قهوتك على بحر الخبر</h1>
+<p data-en="Fresh coffee and sweets baked every day. Choose from the menu and send your order on WhatsApp.">قهوة طازجة وحلى نخبزه كل يوم. اختر من المنيو وأرسل طلبك على واتساب.</p>
+<a class="btn" href="#menu" data-en="See the menu">شوف المنيو</a></div>
+<svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="فنجان قهوة على طاولة أمام البحر وقت الغروب">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f08a63"/><stop offset=".35" stop-color="#2b8c93"/><stop offset="1" stop-color="#0b5661"/></linearGradient>
+<linearGradient id="cof" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8a4a26"/><stop offset="1" stop-color="#5b2c15"/></linearGradient>
+<clipPath id="cup"><path d="M490 196H710C710 290 672 344 600 344S490 290 490 196Z"/></clipPath></defs>
+<circle cx="600" cy="150" r="128" fill="var(--sun)"/>
+<path d="M0 158Q90 140 190 152T420 158V175H0Z" fill="#c9674f" opacity=".55"/><g fill="#8f4a48" opacity=".6"><path d="M62 104h22v52H62zM92 84h16v72H92zM118 116h34v40h-34zM164 98h14v58h-14z"/><path d="M1010 158c30-20 130-22 190-6v24h-190z"/></g>
+<rect y="168" width="1200" height="272" fill="url(#w)"/>
+<g fill="#ffe6bd" opacity=".75"><rect x="496" y="180" width="208" height="5" rx="2"/><rect x="380" y="196" width="80" height="5" rx="2"/><rect x="738" y="200" width="96" height="5" rx="2"/><rect x="410" y="224" width="60" height="4" rx="2"/><rect x="744" y="230" width="58" height="4" rx="2"/></g>
+<g><path d="M232 206h96l-16 22h-62z" fill="#5a2420"/><path d="M276 116v88h-52q40-34 52-88z" fill="#fff4e2"/><path d="M284 100v104h50q-10-66-50-104z" fill="#ffd6b0"/></g>
+<path d="M0 270q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V440H0Z" fill="#0e6a75"/>
+<path d="M0 270q50-22 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0" fill="none" stroke="#bfe8e2" stroke-width="4"/>
+<path d="M0 352H1200V440H0Z" fill="#6b2f1f"/><path d="M0 352H1200V364H0Z" fill="#b5613c"/><path d="M0 396h1200M0 420h1200" stroke="#55230f" stroke-width="3"/>
+<ellipse cx="640" cy="392" rx="190" ry="16" fill="#431a0e" opacity=".7"/>
+<ellipse cx="600" cy="370" rx="172" ry="25" fill="#d9cfc2"/><ellipse cx="600" cy="363" rx="172" ry="23" fill="#fffaf1"/><ellipse cx="600" cy="362" rx="104" ry="11" fill="#dccdbb"/>
+<path d="M704 222c66-14 74 78-20 80" fill="none" stroke="#e6d9c8" stroke-width="20" stroke-linecap="round"/>
+<path d="M490 196H710C710 290 672 344 600 344S490 290 490 196Z" fill="#fffaf1"/>
+<g clip-path="url(#cup)"><path d="M650 180h80v180H590c60-30 74-100 60-180z" fill="#e3d4c1"/><path d="M480 262q28-20 56 0t56 0 56 0 56 0v26q-28 20-56 0t-56 0-56 0-56 0z" fill="#e8492f"/></g>
+<ellipse cx="600" cy="196" rx="110" ry="20" fill="#fffdf8"/><ellipse cx="600" cy="198" rx="97" ry="15" fill="url(#cof)"/>
+<path d="M600 208c-34-6-40-14-22-16 10-1 18 2 22 6 4-4 12-7 22-6 18 2 12 10-22 16z" fill="#f3d3a8"/>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".75"><path d="M566 164c-16-22 16-36 0-62"/><path d="M604 160c-18-26 18-42 0-76"/><path d="M642 164c-16-22 16-36 0-62"/></g>
+<g><ellipse cx="838" cy="384" rx="50" ry="9" fill="#431a0e" opacity=".7"/><ellipse cx="826" cy="370" rx="48" ry="15" fill="#a9642f"/><ellipse cx="826" cy="363" rx="48" ry="15" fill="#d8934c"/><g fill="#5b2c15"><circle cx="804" cy="360" r="5"/><circle cx="826" cy="368" r="5"/><circle cx="846" cy="359" r="5"/><circle cx="824" cy="355" r="4"/></g></g>
+</svg></header>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
+.tabs button{min-height:44px;padding:6px 20px;border:1px solid var(--line);border-radius:8px;background:none}
+.tabs [aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:40px}
+.it{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.it svg{width:76px;height:76px;background:var(--tile);border-radius:12px}
+.it h3{font-size:17px;line-height:1.4}.it p{font-size:14px;line-height:1.5;color:var(--soft)}.it strong{font-size:15px}
+.add{width:46px;height:46px;border:0;border-radius:50%;background:#c93a22;color:#fff;font-size:24px;line-height:1}
+.add.on{background:var(--sea);font-size:17px;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style>
+<main>
+<section class="band" id="menu"><div class="in"><h2 data-en="The menu">المنيو</h2>
+<div class="tabs" id="tabs"></div><div id="items"></div>
+<p class="note" style="margin-top:16px" data-en="Sample items and prices, in Saudi riyals.">أصناف وأسعار تجريبية، بالريال السعودي.</p></div></section>
+
+<style>
+#order{background:var(--sea);color:#fff}
+#order .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:760px){#order .in,#visit .in{grid-template-columns:minmax(0,1fr)!important}}
+.ln{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff40}.ln span:first-child{flex:1}
+.ln button{width:44px;height:44px;border:1px solid #ffffff90;border-radius:8px;background:none;font-size:20px;line-height:1}.ln i{font-style:normal;min-width:1.6em;text-align:center}
+#tot{display:flex;justify-content:space-between;font-size:22px;font-weight:600;padding-top:14px}
+#order label{display:block;margin-bottom:14px;font-size:15px}
+#order input,#order select{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 12px;border:0;border-radius:8px;background:#fff;color:#0b3338;font-size:16px}
+#order .btn{width:100%}#order .btn:disabled{opacity:.55;cursor:not-allowed}
+#msg{margin-top:16px;padding:16px;border-radius:12px;background:#dcf8c6;color:#12321a;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+#out .note{color:#e3f3f1;margin:10px 0}
+#order :focus-visible{outline-color:#fff}
+</style>
+<section class="band" id="order"><div class="in"><div><h2 data-en="Your order">طلبك</h2><div id="cart" aria-live="polite" style="margin-top:14px"></div></div>
+<form id="f"><label><span data-en="Your name">اسمك</span><input id="who" autocomplete="name" maxlength="60"></label>
+<label><span data-en="How would you like it?">كيف تحب تستلمه؟</span><select id="how"><option value="0" data-en="Pickup from the café">استلام من المقهى</option><option value="1" data-en="At my table">على الطاولة</option><option value="2" data-en="Delivery">توصيل</option></select></label>
+<label><span data-en="Notes (optional)">ملاحظات (اختياري)</span><input id="more" maxlength="200"></label>
+<button class="btn" id="send" data-en="Send order on WhatsApp">أرسل الطلب على واتساب</button>
+<div id="out" hidden><pre id="msg"></pre><p class="note" data-en="This is a demo, so nothing was sent. On the real site, this message opens in the café's WhatsApp.">هذا موقع تجريبي، فما انرسل شيء. في الموقع الفعلي تنفتح هذه الرسالة في واتساب المقهى.</p></div></form></div></section>
+
+<style>
+#visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+#visit .btn{margin-top:18px}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}dd{margin:0;font-weight:600}
+footer{background:var(--deep);color:#fff;padding-bottom:96px!important}footer b{font:400 30px/1.2 Lalezar,Tahoma,sans-serif}footer p{font-size:15px;color:#cfe6e4}
+#bar{position:fixed;z-index:6;bottom:14px;inset-inline:16px;max-width:460px;margin:auto;box-shadow:0 6px 24px #0006;justify-content:space-between}#bar[hidden]{display:none}
+</style>
+<section class="band" id="visit"><div class="in"><div><h2 data-en="Visit us">زورونا</h2>
+<p style="margin-top:12px" data-en="On the Al Khobar Corniche, with outdoor seating facing the sea.">على كورنيش الخبر، وعندنا جلسات خارجية مقابل البحر.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Al+Khobar+Corniche" target="_blank" rel="noopener" data-en="Open in Google Maps">افتح في خرائط قوقل</a></div>
+<dl><div><dt data-en="Saturday to Wednesday">السبت إلى الأربعاء</dt><dd data-en="7 am – 12 am">7 ص – 12 ص</dd></div><div><dt data-en="Thursday">الخميس</dt><dd data-en="7 am – 1 am">7 ص – 1 ص</dd></div><div><dt data-en="Friday">الجمعة</dt><dd data-en="1 pm – 1 am">1 م – 1 ص</dd></div></dl></div></section>
+</main>
+<footer class="band"><div class="in"><b data-en="Rukn Al Mawj">ركن الموج</b><p data-en="A demo website for a made-up café. The name, menu, prices and hours are examples.">موقع تجريبي لمقهى خيالي. الاسم والمنيو والأسعار وأوقات العمل كلها أمثلة.</p><p data-en="Website by Maher">تصميم الموقع: ماهر</p></div></footer>
+<a class="btn" id="bar" href="#order" hidden><span id="b1"></span><span id="b2"></span></a>
+
+<script>
+{
+// Client's WhatsApp number, digits only with country code. While empty, the order is only previewed.
+const WHATSAPP='';
+const cats=[['الكل','All'],['حار','Hot'],['بارد','Cold'],['حلى','Sweets']];
+// [category, Arabic name, English name, Arabic text, English text, price, drawing, colour]
+const M=[
+[1,'قهوة سعودية','Saudi coffee','بالهيل والزعفران، مع تمر','With cardamom and saffron, served with dates',12,'cup','#d9a441'],
+[1,'سبانش لاتيه','Spanish latte','إسبريسو وحليب مكثف','Espresso with condensed milk',19,'cup','#c98d5a'],
+[1,'فلات وايت','Flat white','دبل إسبريسو وحليب ناعم','Double espresso with silky milk',17,'cup','#b3703f'],
+[1,'قهوة مقطرة V60','V60 pour-over','اسألنا عن محصول اليوم','Ask us about today’s beans',20,'cup','#5b2c15'],
+[2,'آيس سبانش','Iced Spanish latte','بارد وحلو ومنعش','Cold, sweet and creamy',21,'glass','#c98d5a'],
+[2,'كولد برو','Cold brew','منقوع 16 ساعة','Steeped for 16 hours',20,'glass','#4a2212'],
+[2,'ليمون ونعناع','Lemon and mint','ليمون طازج ونعناع','Fresh lemon and mint',16,'glass','#a9c94a'],
+[3,'كيكة التمر','Date cake','مع صوص التوفي الدافئ','With warm toffee sauce',22,'cake','#8a4a26'],
+[3,'تشيز كيك سان سباستيان','San Sebastián cheesecake','محروقة من فوق وكريمية','Burnt top, creamy centre',26,'cake','#f0cf8b'],
+[3,'كوكيز الشوكولاتة','Chocolate chip cookie','تطلع من الفرن كل صباح','Baked every morning',12,'cookie','#d8934c']];
+const art={
+cup:c=>`<ellipse cx="38" cy="59" rx="26" ry="5" fill="#fff"/><path d="M53 33c13-2 12 15-3 15" fill="none" stroke="#e6d9c8" stroke-width="4"/><path d="M19 28h38c0 18-7 29-19 29S19 46 19 28z" fill="#fff"/><path d="M47 28h10c0 18-7 29-19 29 9-6 11-18 9-29z" fill="#e6d9c8"/><ellipse cx="38" cy="28" rx="19" ry="5" fill="#fffaf1"/><ellipse cx="38" cy="28.500" rx="16" ry="3.500" fill="${c}"/>`,
+glass:c=>`<path d="M43 8l5-4" stroke="#e8492f" stroke-width="3"/><path d="M40 30l4-22" stroke="#e8492f" stroke-width="3"/><path d="M23 16h30l-4 48H27z" fill="#ffffffb0"/><path d="M24 26h28l-3 36H27z" fill="${c}"/><path d="M45 26h7l-3 36h-6z" fill="#0002"/><g fill="#ffffff90"><rect x="28" y="28" width="9" height="9" rx="2"/><rect x="38" y="34" width="9" height="9" rx="2"/></g>`,
+cake:c=>`<ellipse cx="38" cy="59" rx="30" ry="6" fill="#fff"/><path d="M14 38l44-12v28l-44 4z" fill="${c}"/><path d="M14 38l30-18q14-2 14 6z" fill="#6b2f1f"/><path d="M14 47l44-8v4l-44 8z" fill="#fff6"/>`,
+cookie:c=>`<ellipse cx="40" cy="43" rx="26" ry="24" fill="#a9642f"/><circle cx="38" cy="38" r="25" fill="${c}"/><g fill="#5b2c15"><circle cx="28" cy="30" r="4"/><circle cx="45" cy="26" r="4"/><circle cx="50" cy="42" r="4"/><circle cx="34" cy="47" r="4.500"/><circle cx="38" cy="36" r="3"/></g>`};
+const $=i=>document.getElementById(i),T=(a,b)=>en?b:a;
+let en=false,cat=0,cart={},sent=false;
+const nodes=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.textContent,e.dataset.en]);
+const sar=n=>T(n+' ريال','SAR '+n);
+const lines=()=>Object.entries(cart).filter(x=>x[1]>0&&M[x[0]]);
+const total=()=>lines().reduce((s,[i,q])=>s+M[i][5]*q,0);
+function text(){
+ const o=$('how').options[$('how').selectedIndex].textContent,w=$('who').value.trim(),m=$('more').value.trim();
+ return [T('السلام عليكم، أبي أطلب:','Hello, I would like to order:'),...lines().map(([i,q])=>`${q} × ${M[i][en?2:1]} (${sar(M[i][5]*q)})`),T('المجموع: ','Total: ')+sar(total()),T('الاستلام: ','Method: ')+o,w&&T('الاسم: ','Name: ')+w,m&&T('ملاحظات: ','Notes: ')+m].filter(Boolean).join('\n');
+}
+function draw(){
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';
+ nodes.forEach(([e,a,b])=>e.textContent=en?b:a);
+ $('lang').textContent=en?'العربية':'English';$('lang').lang=en?'ar':'en';
+ $('tabs').innerHTML=cats.map((c,i)=>`<button type="button" data-c="${i}" aria-pressed="${i===cat}">${c[+en]}</button>`).join('');
+ $('items').innerHTML=M.map((m,i)=>cat&&m[0]!==cat?'':`<div class="it"><svg viewBox="0 0 76 76" aria-hidden="true">${art[m[6]](m[7])}</svg><div><h3>${m[en?2:1]}</h3><p>${m[en?4:3]}</p><strong>${sar(m[5])}</strong></div><button type="button" class="add ${cart[i]?'on':''}" data-a="${i}" aria-label="${T('أضف ','Add ')+m[en?2:1]}">${cart[i]||'+'}</button></div>`).join('');
+ const l=lines(),n=l.reduce((s,x)=>s+x[1],0);
+ $('cart').innerHTML=l.length?l.map(([i,q])=>`<div class="ln"><span>${M[i][en?2:1]}</span><button type="button" data-m="${i}" aria-label="${T('أنقص','Remove one')}">−</button><i>${q}</i><button type="button" data-a="${i}" aria-label="${T('زد','Add one')}">+</button></div>`).join('')+`<div id="tot"><span>${T('المجموع','Total')}</span><span>${sar(total())}</span></div>`:`<p>${T('طلبك فاضي. اضغط + بجانب أي صنف في المنيو.','Your order is empty. Tap + next to anything on the menu.')}</p>`;
+ $('send').disabled=!n;if(!n)sent=false;
+ $('out').hidden=!sent;if(sent)$('msg').textContent=text();
+ bar();
+}
+let seen=false;
+function bar(){const n=lines().reduce((s,x)=>s+x[1],0);$('bar').hidden=!n||seen;$('b1').textContent=T('شوف طلبك','View order')+' ('+n+')';$('b2').textContent=sar(total())}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(b.id==='lang')en=!en;else if(d.c)cat=+d.c;else if(d.a)cart[d.a]=(cart[d.a]||0)+1;else if(d.m){cart[d.m]--;if(cart[d.m]<1)delete cart[d.m]}else return;
+ const back=d.c?`[data-c="${d.c}"]`:d.a?`#${b.closest('#cart')?'cart':'items'} [data-a="${d.a}"]`:d.m?`#cart [data-m="${d.m}"]`:'';
+ draw();if(back)document.querySelector(back)?.focus({preventScroll:true});
+});
+$('f').addEventListener('submit',e=>{e.preventDefault();if(!lines().length)return;
+ if(WHATSAPP){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text());a.target='_blank';a.rel='noopener';a.click()}else{sent=true;draw()}});
+$('f').addEventListener('input',()=>{if(sent)$('msg').textContent=text()});
+const io=new IntersectionObserver(x=>{seen=x[0].isIntersecting;bar()});io.observe($('order'));
+const h=window.claude?.hot,start=d=>{if(d&&d.cart){en=!!d.en;cat=d.cat|0;cart=d.cart;['who','how','more'].forEach(i=>{if(d[i]!=null)$(i).value=d[i]})}draw()};
+h?.snapshot?.(()=>({en,cat,cart,who:$('who').value,how:$('how').value,more:$('more').value}));
+if(h?.ready)h.ready(start);else start(h?.data);
+}
+</script>
+</body>
+</html>
